@@ -1,0 +1,144 @@
+/* ─── Roster Design Tokens ────────────────────────────────────────────────────
+   All colors are neutral. Instructor content (photos, names) provides the color.
+   Five instructor themes share the same component shapes — only tokens change.
+   ─────────────────────────────────────────────────────────────────────────── */
+
+/* ── Roster brand (dashboard chrome, marketing, emails) ── */
+:root {
+  /* Surfaces */
+  --bg: #F7F3EC;
+  --surface: #FFFFFF;
+  --surface-raised: #F0EBE2;
+  --surface-overlay: rgba(247, 243, 236, 0.92);
+
+  /* Ink */
+  --ink: #0E0D0B;
+  --ink-muted: #6B655B;
+  --ink-faint: #A09890;
+
+  /* Lines */
+  --line: #E8E1D4;
+  --line-strong: #C8BFB0;
+
+  /* Accent (ink-based — no color accents) */
+  --accent: #0E0D0B;
+  --accent-fg: #F7F3EC;
+
+  /* Status */
+  --success: #2D6A4F;
+  --success-bg: #D8F3DC;
+  --warning: #7B5E00;
+  --warning-bg: #FFF3CD;
+  --error: #9B1C1C;
+  --error-bg: #FDE8E8;
+  --info: #1E3A5F;
+  --info-bg: #DBEAFE;
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Shadow */
+  --shadow-sm: 0 1px 2px rgba(14, 13, 11, 0.06);
+  --shadow-md: 0 4px 12px rgba(14, 13, 11, 0.08);
+  --shadow-lg: 0 12px 32px rgba(14, 13, 11, 0.12);
+
+  /* Typography */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-sans: 'Inter Tight', 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+/* ── Dark mode (system preference) ── */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0E0D0B;
+    --surface: #1A1815;
+    --surface-raised: #221F1B;
+    --surface-overlay: rgba(14, 13, 11, 0.92);
+    --ink: #F7F3EC;
+    --ink-muted: #9C958A;
+    --ink-faint: #6B655B;
+    --line: #2A2722;
+    --line-strong: #3D3830;
+    --accent: #F7F3EC;
+    --accent-fg: #0E0D0B;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   INSTRUCTOR THEMES — applied to [data-theme="..."] on the booking page root
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ── Cream (default) — warm, soft, dance-studio ── */
+[data-theme="cream"] {
+  --bg: #F7F3EC;
+  --surface: #FFFFFF;
+  --surface-raised: #F0EBE2;
+  --ink: #0E0D0B;
+  --ink-muted: #6B655B;
+  --ink-faint: #A09890;
+  --line: #E8E1D4;
+  --line-strong: #C8BFB0;
+  --accent: #0E0D0B;
+  --accent-fg: #F7F3EC;
+}
+
+/* ── Bone — cooler off-white, gallery ── */
+[data-theme="bone"] {
+  --bg: #EEEAE2;
+  --surface: #F8F6F2;
+  --surface-raised: #E5E0D6;
+  --ink: #171513;
+  --ink-muted: #5E5850;
+  --ink-faint: #9A9288;
+  --line: #DDD8CE;
+  --line-strong: #BDB6AA;
+  --accent: #171513;
+  --accent-fg: #EEEAE2;
+}
+
+/* ── Paper — pure white, editorial ── */
+[data-theme="paper"] {
+  --bg: #FFFFFF;
+  --surface: #F9F9F9;
+  --surface-raised: #F2F2F2;
+  --ink: #0A0A0A;
+  --ink-muted: #5C5C5C;
+  --ink-faint: #9E9E9E;
+  --line: #E8E8E8;
+  --line-strong: #C8C8C8;
+  --accent: #0A0A0A;
+  --accent-fg: #FFFFFF;
+}
+
+/* ── Smoke — soft gray, modern ── */
+[data-theme="smoke"] {
+  --bg: #E5E2DC;
+  --surface: #F0EDE8;
+  --surface-raised: #DAD6CF;
+  --ink: #1A1815;
+  --ink-muted: #5A5650;
+  --ink-faint: #96918A;
+  --line: #D4D0C8;
+  --line-strong: #B8B3AA;
+  --accent: #1A1815;
+  --accent-fg: #E5E2DC;
+}
+
+/* ── Noir — dark mode, moody studio ── */
+[data-theme="noir"] {
+  --bg: #0E0D0B;
+  --surface: #1A1815;
+  --surface-raised: #221F1B;
+  --ink: #F2EBDD;
+  --ink-muted: #9C958A;
+  --ink-faint: #6B655B;
+  --line: #2A2722;
+  --line-strong: #3D3830;
+  --accent: #F2EBDD;
+  --accent-fg: #0E0D0B;
+}

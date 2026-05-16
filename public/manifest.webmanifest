@@ -1,0 +1,36 @@
+{
+  "name": "Roster",
+  "short_name": "Roster",
+  "description": "The all-in-one booking and payment platform for independent movement instructors.",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#F7F3EC",
+  "theme_color": "#0E0D0B",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "My Classes",
+      "url": "/dashboard/classes",
+      "description": "View and manage your classes"
+    },
+    {
+      "name": "Payments",
+      "url": "/dashboard/payments",
+      "description": "View payment history"
+    }
+  ]
+}
